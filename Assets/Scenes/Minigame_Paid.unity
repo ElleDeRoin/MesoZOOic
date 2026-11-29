@@ -1079,6 +1079,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DinoDig.ClawController
   holdPoint: {fileID: 1895762488}
+  clawRenderer: {fileID: 799628913}
+  openSprite: {fileID: 21300000, guid: fddf411efa5b6534fa427cad7d1d60b3, type: 3}
+  closedSprite: {fileID: 21300000, guid: 40ced8a856b49d84fabcab34eaddb623, type: 3}
   horizontalSpeed: 14
   verticalSpeed: 14
   restY: 9
@@ -1133,7 +1136,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: fddf411efa5b6534fa427cad7d1d60b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3103,6 +3106,8 @@ MonoBehaviour:
   grid: {fileID: 877054921}
   claw: {fileID: 799628912}
   cascadeStepDelay: 0.15
+  matchShakeDuration: 0.5
+  matchShakeMagnitude: 0.2
   audioSource: {fileID: 0}
   winSound: {fileID: 8300000, guid: d009072074927a648b62ebbc86379919, type: 3}
   loseSound: {fileID: 8300000, guid: 55264574ca62b494a8271a76aae2049d, type: 3}
@@ -3727,7 +3732,7 @@ Transform:
   m_GameObject: {fileID: 1895762487}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -9, z: 0}
+  m_LocalPosition: {x: 0, y: -5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
