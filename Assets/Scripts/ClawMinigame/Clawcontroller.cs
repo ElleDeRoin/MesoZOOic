@@ -8,6 +8,11 @@ namespace DinoDig
         [Header("References")]
         [SerializeField] private Transform holdPoint;
 
+        [Header("Claw Sprites")]
+        [SerializeField] private SpriteRenderer clawRenderer;
+        [SerializeField] private Sprite openSprite;
+        [SerializeField] private Sprite closedSprite;
+
         [Header("Speeds")]
         [SerializeField] private float horizontalSpeed = 8f;
         [SerializeField] private float verticalSpeed = 6f;
@@ -39,6 +44,11 @@ namespace DinoDig
             moveAudioSource.spatialBlend = 0f;
             moveAudioSource.clip = moveClip;
             moveAudioSource.volume = moveVolume;
+
+            if (clawRenderer == null)
+                clawRenderer = GetComponentInChildren<SpriteRenderer>();
+
+            SetClawOpen(true);
         }
 
         private void Start()
@@ -53,6 +63,17 @@ namespace DinoDig
             _lastY = y;
 
             SetMoveSound(movingVertically);
+        }
+
+        private void SetClawOpen(bool open)
+        {
+            if (clawRenderer == null)
+                return;
+
+            Sprite sprite = open ? openSprite : closedSprite;
+
+            if (sprite != null)
+                clawRenderer.sprite = sprite;
         }
 
         private void SetMoveSound(bool shouldPlay)
@@ -110,6 +131,8 @@ namespace DinoDig
             target.transform.localPosition = Vector3.zero;
             HeldPiece = target;
 
+            SetClawOpen(false);
+
             yield return MoveVertical(restY);
 
             IsBusy = false;
@@ -144,6 +167,8 @@ namespace DinoDig
             HeldPiece.transform.SetParent(null);
             bool success = grid.PushTop(column, HeldPiece);
             HeldPiece = null;
+
+            SetClawOpen(true);
 
             yield return MoveVertical(restY);
 
