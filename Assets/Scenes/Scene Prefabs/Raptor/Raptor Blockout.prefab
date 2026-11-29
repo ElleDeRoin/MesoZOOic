@@ -15327,15 +15327,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DinoWashing
   dinoRoot: {fileID: 0}
-  dirtSprites:
-  - {fileID: 21300000, guid: 2d2cb15be4703e44d919447c65134f70, type: 3}
-  minDirt: 3
-  maxDirt: 8
-  dirtSize: 0.5
-  surfaceOffset: 0.02
-  minDirtSpacing: 0.05
-  sortingOrder: 10
-  secondsToWashDirt: 0.4
+  dirtSpots: []
+  minSpots: 2
+  secondsToWashSpot: 0.6
+  shrinkTo: 0.4
   bubbleSprites:
   - {fileID: 21300000, guid: 0d08e4148465b144aa3b08a5f3a9d356, type: 3}
   - {fileID: 21300000, guid: c74bb5817f1efc443b3f91b4fbd2a7f2, type: 3}
@@ -15345,6 +15340,7 @@ MonoBehaviour:
   bubbleRiseSpeed: 0.5
   bubbleSway: 0.1
   bubbleSizeRange: {x: 0.2, y: 0.45}
+  sortingOrder: 10
   shineSprites:
   - {fileID: 21300000, guid: c37fc05f391081c41baf4323a164ec08, type: 3}
   - {fileID: 21300000, guid: 3fafe63b62b01f94f8f75956c08e82e4, type: 3}
@@ -16218,7 +16214,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3206118163372877864, guid: cbf0cbc0a615322469d8217715f946c7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.49942893
+      value: 0.534
       objectReference: {fileID: 0}
     - target: {fileID: 3206118163372877864, guid: cbf0cbc0a615322469d8217715f946c7, type: 3}
       propertyPath: m_LocalPosition.y
@@ -16226,7 +16222,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3206118163372877864, guid: cbf0cbc0a615322469d8217715f946c7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.25113893
+      value: 0.511
       objectReference: {fileID: 0}
     - target: {fileID: 3206118163372877864, guid: cbf0cbc0a615322469d8217715f946c7, type: 3}
       propertyPath: m_LocalRotation.w

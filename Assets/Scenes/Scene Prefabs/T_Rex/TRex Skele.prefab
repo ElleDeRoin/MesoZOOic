@@ -15347,6 +15347,18 @@ PrefabInstance:
       propertyPath: dinoStats
       value: 
       objectReference: {fileID: 674349272880049219}
+    - target: {fileID: 6678686556123623521, guid: f54f516934a77c54083ef96a81e8cfd6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5736874
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678686556123623521, guid: f54f516934a77c54083ef96a81e8cfd6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5736874
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678686556123623521, guid: f54f516934a77c54083ef96a81e8cfd6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5736874
+      objectReference: {fileID: 0}
     - target: {fileID: 6877592768083971254, guid: f54f516934a77c54083ef96a81e8cfd6, type: 3}
       propertyPath: m_Layer
       value: 3
